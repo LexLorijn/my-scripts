@@ -37,3 +37,6 @@ $mountList | Format-Table -AutoSize
 
 # OPTIONAL: Uncomment the line below (remove the #) to also save this as a CSV file to your desktop
 # $mountList | Export-Csv -Path "$env:USERPROFILE\Desktop\Docker_Mounts.csv" -NoTypeInformation
+
+# Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+# Unblock-File -Path
